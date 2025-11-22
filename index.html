@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guddan TV Center | LED / LCD / Smart TV Repair in Jhansi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Guddan TV Center - LED, LCD & Smart TV repair & service near Elite Chouraha, Civil Lines, Jhansi. Fast, affordable and trusted TV repair."
+  />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f2b55;
+      --primary-dark: #08152b;
+      --accent: #b0161d;
+      --bg: #050816;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: #050816;  /* dark full background */
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+
+    header {
+      background: linear-gradient(
+        135deg,
+        #020617 0%,
+        #0b1120 40%,
+        #111827 100%
+      );
+      color: var(--white);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 10px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 1.5px;
+    }
+
+    .logo-sub {
+      font-size: 11px;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 14px;
+    }
+
+    .nav-links a {
+      font-weight: 400;
+      opacity: 0.9;
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    .nav-call {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      background: rgba(0, 0, 0, 0.28);
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      white-space: nowrap;
+    }
+
+    .nav-call strong { font-weight: 600; }
+
+    /* Language toggle */
+
+    .lang-toggle {
+      display: flex;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      background: rgba(0, 0, 0, 0.18);
+    }
+
+    .lang-btn {
+      border: none;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+      background: transparent;
+      color: #e3ebff;
+      transition: all 0.16s ease;
+    }
+
+    .lang-btn.active {
+      background: #ffd54a;
+      color: #202020;
+    }
+
+    .lang-btn:not(.active):hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Hero */
+
+    .hero {
+      background: radial-gradient(circle at top left, #111827 0, #020617 45%, #020617 100%);
+      padding: 36px 0 40px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 30px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: var(--white);
+      font-size: 11px;
+      margin-bottom: 12px;
+      backdrop-filter: blur(6px);
+    }
+
+    .badge span { font-size: 14px; }
+
+    .hero-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .hero-title .highlight { color: #ffd54a; }
+
+    .city-highlight {
+      color: #ffd54a;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: #e2e8ff;
+      margin-bottom: 14px;
+      max-width: 460px;
+    }
+
+    .hero-tagline {
+      font-size: 13px;
+      color: #ffebee;
+      margin-bottom: 16px;
+    }
+
+    .hero-tagline strong { color: #fff; }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-size: 13px;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.18s ease;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-primary {
+      background: #ffd54a;
+      color: #202020;
+    }
+
+    .btn-primary:hover {
+      background: #ffcc33;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.7);
+    }
+
+    .btn-outline {
+      background: rgba(15, 23, 42, 0.8);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+    }
+
+    .btn-outline:hover {
+      background: rgba(15, 23, 42, 1);
+      transform: translateY(-1px);
+    }
+
+    /* ✅ WhatsApp green button */
+    .btn-whatsapp {
+      background: #25D366;              /* official green */
+      color: #0b1f10;
+      border: 1px solid #1da653;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.7);
+    }
+
+    /* Simple CSS WhatsApp-style icon (no image needed) */
+.wa-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #25D366;      /* green circle */
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* white phone symbol inside circle */
+.wa-logo::before {
+  content: "☎";             /* phone icon */
+}
+
+
+    .hero-note {
+      font-size: 11px;
+      color: #e0e0e0;
+    }
+
+    .hero-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(15, 43, 85, 0.12);
+      position: relative;
+      overflow: hidden;
+      color: #111827;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, rgba(255, 213, 74, 0.35), transparent 60%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-card-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    .hero-tag {
+      font-size: 11px;
+      margin-bottom: 4px;
+      color: var(--primary-dark);
+      font-weight: 600;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-owner {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 6px 0 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* bigger profile icon */
+    .hero-owner-photo {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background-image:
+        url("owner-photo.jpg"),
+        radial-gradient(circle at top, #ffd54a, #b0161d);
+      background-size: cover, 140%;
+      background-position: center;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 2px rgba(148, 163, 184, 0.6);
+      flex-shrink: 0;
+    }
+
+    .hero-owner-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary-dark);
+    }
+
+    .hero-owner-role {
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+    .hero-list {
+      list-style: none;
+      font-size: 13px;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 6px;
+      color: #4b5563;
+    }
+
+    .hero-list li span {
+      color: var(--accent);
+      font-size: 14px;
+      margin-top: 1px;
+    }
+
+    .hero-card-footer {
+      padding-top: 8px;
+      border-top: 1px dashed rgba(0, 0, 0, 0.1);
+      font-size: 11px;
+      color: #6b7280;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Sections */
+
+    .section {
+      padding: 36px 0;
+      background: #050816;       /* dark sections */
+    }
+
+    .section-alt {
+      padding: 36px 0;
+      background: #ffffff;       /* about white */
+      color: #111827;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .section-kicker {
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .section-sub {
+      font-size: 13px;
+      color: #6b7280;
+      margin-top: 4px;
+    }
+
+    .section:not(.section-alt) .section-title {
+      color: #f9fafb;
+    }
+    .section:not(.section-alt) .section-sub {
+      color: #9ca3af;
+    }
+    .section:not(.section-alt) .section-kicker {
+      color: #f97373;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 26px;
+      align-items: flex-start;
+    }
+
+    .para {
+      font-size: 13px;
+      color: #4b5563;
+      margin-bottom: 10px;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(15, 43, 85, 0.18);
+      font-size: 11px;
+      color: var(--primary-dark);
+      background: #f3f5ff;
+    }
+
+    .about-card {
+      background: #f8f9ff;
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 12px;
+      border: 1px solid rgba(15, 43, 85, 0.08);
+      color: #111827;
+    }
+
+    .about-card strong { color: var(--primary-dark); }
+
+    /* Services */
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 12px 12px 10px;
+      border: 1px solid rgba(15, 43, 85, 0.08);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      font-size: 13px;
+      transition: all 0.18s ease;
+      position: relative;
+      overflow: hidden;
+      color: #111827;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(15, 43, 85, 0.08), transparent 55%);
+      opacity: 0;
+      transition: opacity 0.18s ease;
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+      border-color: rgba(15, 43, 85, 0.4);
+    }
+
+    .service-card:hover::before { opacity: 1; }
+
+    .service-title {
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--primary-dark);
+      font-size: 14px;
+    }
+
+    .service-desc {
+      font-size: 12px;
+      color: #4b5563;
+      margin-bottom: 4px;
+    }
+
+    .service-meta {
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Contact */
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .contact-box {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 12px 14px;
+      border: 1px solid rgba(15, 43, 85, 0.1);
+      font-size: 13px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6);
+      color: #111827;
+    }
+
+    .contact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .contact-value {
+      font-size: 13px;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+
+    .contact-small {
+      font-size: 11px;
+      color: #4b5563;
+    }
+
+    .contact-actions {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .map-placeholder {
+      border-radius: 14px;
+      border: 1px dashed rgba(148, 163, 184, 0.7);
+      background: rgba(15, 23, 42, 0.9);
+      padding: 14px;
+      font-size: 12px;
+      color: #e5e7eb;
+    }
+
+    .map-placeholder strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #f9fafb;
+    }
+
+    /* Footer */
+
+    footer {
+      padding: 10px 0 14px;
+      background: #020617;
+      color: #9ca3af;
+      font-size: 11px;
+      margin-top: 24px;
+      box-shadow: 0 -4px 18px rgba(0,0,0,0.7);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .footer-inner a { color: #dbe4ff; }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-title { font-size: 26px; }
+      .nav { flex-wrap: wrap; gap: 10px; }
+      .nav-links { display: none; }
+      .two-column,
+      .grid-3,
+      .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero {
+        background: linear-gradient(180deg, #020617 0, #020617 40%, #050816 100%);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding-top: 26px; }
+      .section, .section-alt { padding: 26px 0; }
+      header { padding: 10px 14px; }
+    }
+  </style>
+</head>
+
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div>
+          <div class="logo-text">GUDDAN TV CENTER</div>
+          <div class="logo-sub"
+               data-en="LED / LCD / SMART TV REPAIR & SERVICE"
+               data-hi="एलईडी / एलसीडी / स्मार्ट टीवी मरम्मत एवं सेवा">
+            LED / LCD / SMART TV REPAIR & SERVICE
+          </div>
+        </div>
+        <div class="nav-right">
+          <div class="lang-toggle">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="hi">हिन्दी</button>
+          </div>
+          <div class="nav-links">
+            <a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+            <a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a>
+            <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+          </div>
+          <a href="tel:9415194426" class="nav-call">
+            <span>📞</span>
+            <span>
+              <strong data-en="Call Now:" data-hi="अभी कॉल करें:">Call Now:</strong>
+              9415194426
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- LEFT SIDE -->
+        <div>
+          <div class="badge">
+            <span>⭐</span>
+            <span
+              data-en="Trusted TV Repair Near Elite Chouraha, Civil Lines"
+              data-hi="एलीट चौराहा, सिविल लाइंस के पास विश्वसनीय टीवी मरम्मत सेवा">
+              Trusted TV Repair Near Elite Chouraha, Civil Lines
+            </span>
+          </div>
+
+          <h1 class="hero-title"
+              data-en='Fast &amp; Reliable <span class="highlight">TV Repair</span> in <span class="city-highlight">Jhansi</span>'
+              data-hi='झाँसी में तेज़ और विश्वसनीय <span class="highlight">टीवी मरम्मत</span>'>
+            Fast &amp; Reliable <span class="highlight">TV Repair</span> in <span class="city-highlight">Jhansi</span>
+          </h1>
+
+          <p class="hero-subtitle"
+             data-en="LED, LCD &amp; Smart TV repair, service &amp; installation – professional work with genuine parts and clear communication."
+             data-hi="एलईडी, एलसीडी तथा स्मार्ट टीवी की मरम्मत, सेवा एवं इंस्टॉलेशन – उच्च गुणवत्ता वाले पुर्ज़ों और स्पष्ट जानकारी के साथ।">
+            LED, LCD &amp; Smart TV repair, service &amp; installation – professional work with genuine parts and clear communication.
+          </p>
+
+          <p class="hero-tagline"
+             data-en='No picture? No sound? Screen damage or backlight problem? <strong>Sabka solution Guddan TV Center me milega.</strong>'
+             data-hi='तस्वीर नहीं आ रही? आवाज़ नहीं आ रही? स्क्रीन टूटी है या बैकलाइट की समस्या है? <strong>इन सभी समस्याओं का समाधान गुद्दन टीवी सेंटर पर उपलब्ध है।</strong>'>
+            No picture? No sound? Screen damage or backlight problem?
+            <strong>Sabka solution Guddan TV Center me milega.</strong>
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:9415194426"
+               class="btn btn-primary"
+               data-en="📞 Call for Same-Day Service"
+               data-hi="📞 उसी दिन सेवा हेतु कॉल करें">
+              📞 Call for Same-Day Service
+            </a>
+
+            <!-- ✅ GREEN WHATSAPP BUTTON + ICON -->
+            <a href="https://wa.me/9415194426"
+               class="btn btn-whatsapp"
+               data-en='<span class="wa-logo"></span> Chat on WhatsApp'
+               data-hi='<span class="wa-logo"></span> व्हाट्सऐप पर चैट करें'>
+              <span class="wa-logo"></span> Chat on WhatsApp
+            </a>
+          </div>
+
+          <p class="hero-note"
+             data-en="Open: Mon–Sun • 10:00 AM – 8:00 PM • Tuesday Closed"
+             data-hi="समय: सोमवार, बुधवार–रविवार • सुबह 10:00 बजे से शाम 8:00 बजे तक • मंगलवार अवकाश">
+            Open: Mon–Sun • 10:00 AM – 8:00 PM • Tuesday Closed
+          </p>
+        </div>
+
+        <!-- RIGHT SIDE CARD -->
+        <div>
+          <div class="hero-card">
+            <div class="hero-card-title"
+                 data-en="Quick Service Overview"
+                 data-hi="त्वरित सेवा विवरण">
+              Quick Service Overview
+            </div>
+
+            <div class="hero-tag"
+                 data-en="We Specialise In"
+                 data-hi="हम जिन सेवाओं में विशेषज्ञ हैं">
+              We Specialise In
+            </div>
+
+            <!-- Owner inside card -->
+            <div class="hero-owner">
+              <div class="hero-owner-photo"></div>
+              <div>
+                <div class="hero-owner-name"
+                     data-en="Owner / Technician"
+                     data-hi="स्वामी / तकनीशियन">
+                  Owner / Technician
+                </div>
+                <div class="hero-owner-role"
+                     data-en="TV Repair Specialist – Civil Lines, Jhansi"
+                     data-hi="टीवी मरम्मत विशेषज्ञ – सिविल लाइंस, झाँसी">
+                  TV Repair Specialist – Civil Lines, Jhansi
+                </div>
+              </div>
+            </div>
+
+            <ul class="hero-list">
+              <li>
+                <span>✔</span>
+                <span data-en="LED / LCD / Smart TV repair &amp; servicing"
+                      data-hi="एलईडी, एलसीडी एवं स्मार्ट टीवी की मरम्मत और सर्विस">
+                  LED / LCD / Smart TV repair &amp; servicing
+                </span>
+              </li>
+              <li>
+                <span>✔</span>
+                <span data-en="No picture / no sound / flickering screen issues"
+                      data-hi="तस्वीर न आना, आवाज़ न आना या स्क्रीन का टिमटिमाना">
+                  No picture / no sound / flickering screen issues
+                </span>
+              </li>
+              <li>
+                <span>✔</span>
+                <span data-en="Panel &amp; backlight repair / replacement"
+                      data-hi="पैनल एवं बैकलाइट की मरम्मत / प्रतिस्थापन">
+                  Panel &amp; backlight repair / replacement
+                </span>
+              </li>
+              <li>
+                <span>✔</span>
+                <span data-en="Motherboard repair &amp; part-level work"
+                      data-hi="मदरबोर्ड मरम्मत एवं पार्ट-लेवल कार्य">
+                  Motherboard repair &amp; part-level work
+                </span>
+              </li>
+              <li>
+                <span>✔</span>
+                <span data-en="Wall mounting &amp; installation support"
+                      data-hi="टीवी वॉल माउंटिंग एवं इंस्टॉलेशन सहायता">
+                  Wall mounting &amp; installation support
+                </span>
+              </li>
+              <li>
+                <span>✔</span>
+                <span data-en="Home service available (selected areas)"
+                      data-hi="चयनित क्षेत्रों में होम सर्विस उपलब्ध">
+                  Home service available (selected areas)
+                </span>
+              </li>
+            </ul>
+
+            <div class="hero-card-footer"
+                 data-en="Justdial / Google listing &amp; local reputation – trusted &amp; affordable TV repair shop in Civil Lines, Jhansi."
+                 data-hi="जस्टडायल / गूगल लिस्टिंग तथा स्थानीय विश्वास के साथ – सिविल लाइंस, झाँसी स्थित विश्वसनीय एवं किफ़ायती टीवी मरम्मत केंद्र।">
+              Justdial / Google listing &amp; local reputation – trusted &amp; affordable TV repair shop in Civil Lines, Jhansi.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker"
+             data-en="About the shop"
+             data-hi="दुकान के बारे में">
+          About the shop
+        </div>
+        <h2 class="section-title"
+            data-en="Guddan TV Center – Jhansi ka trusted TV doctor"
+            data-hi="गुद्दन टीवी सेंटर – झाँसी का विश्वसनीय टीवी विशेषज्ञ">
+          Guddan TV Center – Jhansi ka trusted TV doctor
+        </h2>
+        <p class="section-sub"
+           data-en="Located near Elite Chouraha, Tilak Market, Civil Lines – easy to reach, easy to trust."
+           data-hi="एलीट चौराहा, तिलक मार्केट, सिविल लाइंस के निकट स्थित – पहुँचना सरल, विश्वास करना सहज।">
+          Located near Elite Chouraha, Tilak Market, Civil Lines – easy to reach, easy to trust.
+        </p>
+      </div>
+
+      <div class="two-column">
+        <div>
+          <p class="para"
+             data-en="Focus simple hai – TV ko theek karna, jaldi karna aur genuine parts se karna. Ghar ka LED ho, office ka display ho ya Smart TV – pehle detail se check, phir clear estimate."
+             data-hi="हमारा मुख्य उद्देश्य सरल है – आपके टीवी को सही समय पर, सही तरीके से तथा विश्वसनीय पुर्ज़ों के साथ ठीक करना। घर का एलईडी हो, कार्यालय की स्क्रीन हो या स्मार्ट टीवी – पहले विस्तृत जाँच, फिर स्पष्ट अनुमान।">
+            Focus simple hai – TV ko theek karna, jaldi karna aur genuine parts se karna. Ghar ka LED ho, office ka display ho ya Smart TV – pehle detail se check, phir clear estimate.
+          </p>
+          <p class="para"
+             data-en="Customer ko confusion-free service mile – kya problem hai, kaunsa part change hoga, kitna time aur approx kitna kharcha – sab simple language me explain kiya jaata hai."
+             data-hi="हम यह सुनिश्चित करते हैं कि ग्राहक को बिना उलझन वाली सेवा मिले – क्या समस्या है, कौन-सा पुर्जा बदलेगा, कितना समय लगेगा और लगभग कितना खर्च आएगा – यह सब सरल भाषा में समझाया जाता है।">
+            Customer ko confusion-free service mile – kya problem hai, kaunsa part change hoga, kitna time aur approx kitna kharcha – sab simple language me explain kiya jaata hai.
+          </p>
+
+          <div class="pill-list">
+            <div class="pill">LED / LCD / Smart TV Specialist</div>
+            <div class="pill">Panel &amp; Backlight Repair</div>
+            <div class="pill">On-site checking (selected areas)</div>
+            <div class="pill">Friendly explanation &amp; support</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="about-card">
+            <p><strong>Shop Address</strong></p>
+            <p>
+              24 A, Near Elite Chouraha, Tilak Market,<br />
+              Civil Lines, Jhansi – 284001, Uttar Pradesh
+            </p>
+            <br />
+            <p><strong data-en="Timing" data-hi="समय">Timing</strong></p>
+            <p>
+              Mon–Sun: 10:00 AM – 8:00 PM<br />
+              Tuesday: <span style="color: var(--accent); font-weight: 600;">Closed</span>
+            </p>
+            <br />
+            <p><strong data-en="Contact" data-hi="संपर्क">Contact</strong></p>
+            <p>
+              Phone / WhatsApp: <strong>9415194426</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker"
+             data-en="Our Services"
+             data-hi="हमारी सेवाएँ">
+          Our Services
+        </div>
+        <h2 class="section-title"
+            data-en="TV Repair &amp; Service Offerings"
+            data-hi="टीवी मरम्मत एवं सेवा से संबंधित सुविधाएँ">
+          TV Repair &amp; Service Offerings
+        </h2>
+        <p class="section-sub"
+           data-en="TV se related jo main problems hoti hain – un sab ke solutions yahan cover hain."
+           data-hi="टीवी से संबंधित प्रमुख समस्याओं के समाधान के लिए आवश्यक सभी मुख्य सेवाएँ यहाँ उपलब्ध हैं।">
+          TV se related jo main problems hoti hain – un sab ke solutions yahan cover hain.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="service-card">
+          <div class="service-title">LED / LCD / Smart TV Repair</div>
+          <p class="service-desc"
+             data-en="TV on nahi ho raha, screen black, freeze ya restart loop – detail checking ke saath proper solution."
+             data-hi="टीवी ऑन नहीं हो रहा, स्क्रीन काली है, फ्रीज़ हो रही है या बार-बार रीस्टार्ट हो रही है – विस्तृत जाँच के साथ उचित समाधान।">
+            TV on nahi ho raha, screen black, freeze ya restart loop – detail checking ke saath proper solution.
+          </p>
+          <div class="service-meta"
+               data-en="Symptoms: screen off, logo loop, hang"
+               data-hi="लक्षण: स्क्रीन ऑफ, लोगो पर अटकना, सिस्टम हैंग होना">
+            Symptoms: screen off, logo loop, hang
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-title">No Picture / No Sound Issue</div>
+          <p class="service-desc"
+             data-en="Awaaz aa rahi hai par picture nahi, ya picture hai par sound nahi – board, cable ya panel related problem check hoti hai."
+             data-hi="आवाज़ आ रही है पर तस्वीर नहीं, या तस्वीर है पर आवाज़ नहीं – बोर्ड, केबल या पैनल से संबंधित समस्या की जाँच एवं समाधान।">
+            Awaaz aa rahi hai par picture nahi, ya picture hai par sound nahi – board, cable ya panel related problem check hoti hai.
+          </p>
+          <div class="service-meta"
+               data-en="Fast diagnosis &amp; clear estimation"
+               data-hi="तेज़ जाँच एवं स्पष्ट अनुमान">
+            Fast diagnosis &amp; clear estimation
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-title">Panel &amp; Backlight Repair</div>
+          <p class="service-desc"
+             data-en="Light aa rahi hai par image dull, dark ya lines – special tools ke saath panel &amp; backlight work."
+             data-hi="रोशनी तो है लेकिन तस्वीर धुंधली, बहुत गहरी या लाइनों के साथ दिख रही है – पैनल एवं बैकलाइट की मरम्मत विशेष उपकरणों के साथ।">
+            Light aa rahi hai par image dull, dark ya lines – special tools ke saath panel &amp; backlight work.
+          </p>
+          <div class="service-meta"
+               data-en="Heavy issues ke liye expert support"
+               data-hi="गंभीर समस्याओं हेतु अनुभवी तकनीकी सहायता">
+            Heavy issues ke liye expert support
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-title">Motherboard &amp; Parts</div>
+          <p class="service-desc"
+             data-en="Power board, main board, T-CON, etc. – jaha repair possible ho, waha repair; warna genuine replacement suggest."
+             data-hi="पावर बोर्ड, मेन बोर्ड, टी-कॉन आदि – जहाँ संभव हो वहाँ मरम्मत, अन्यथा उपयुक्त एवं विश्वसनीय पुर्ज़ों का प्रतिस्थापन।">
+            Power board, main board, T-CON, etc. – jaha repair possible ho, waha repair; warna genuine replacement suggest.
+          </p>
+          <div class="service-meta"
+               data-en="Genuine parts &amp; warranty (as discussed)"
+               data-hi="विश्वसनीय पुर्ज़े एवं सहमति अनुसार वारंटी">
+            Genuine parts &amp; warranty (as discussed)
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-title">Wall Mounting &amp; Installation</div>
+          <p class="service-desc"
+             data-en="Naya TV liya ya position change karni hai? TV wall mount, basic setup &amp; cable management mein help."
+             data-hi="नया टीवी लगवाना हो या पुराने की स्थिति बदलनी हो – दीवार पर सुरक्षित स्थापना, मूल सेटअप तथा केबल प्रबंधन की सुविधा।">
+            Naya TV liya ya position change karni hai? TV wall mount, basic setup &amp; cable management mein help.
+          </p>
+          <div class="service-meta"
+               data-en="Clean &amp; safe installation"
+               data-hi="साफ-सुथरी एवं सुरक्षित इंस्टॉलेशन">
+            Clean &amp; safe installation
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-title">Home Service (Selected Areas)</div>
+          <p class="service-desc"
+             data-en="Jhansi ke selected areas mein home visit option. Visit charges &amp; details call ya WhatsApp par bataye jaate hain."
+             data-hi="झाँसी के चयनित क्षेत्रों में घर पर जाँच की सुविधा उपलब्ध। विज़िट शुल्क एवं अन्य विवरण फ़ोन या व्हाट्सऐप पर स्पष्ट रूप से बताए जाते हैं।">
+            Jhansi ke selected areas mein home visit option. Visit charges &amp; details call ya WhatsApp par bataye jaate hain.
+          </p>
+          <div class="service-meta"
+               data-en="Heavy TVs &amp; busy customers ke liye best"
+               data-hi="भारी टीवी अथवा व्यस्त ग्राहकों के लिए उपयुक्त विकल्प">
+            Heavy TVs &amp; busy customers ke liye best
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker"
+             data-en="Contact"
+             data-hi="संपर्क जानकारी">
+          Contact
+        </div>
+        <h2 class="section-title"
+            data-en="Call, WhatsApp or Visit the Shop"
+            data-hi="कॉल करें, व्हाट्सऐप करें या सीधे दुकान पर आएँ">
+          Call, WhatsApp or Visit the Shop
+        </h2>
+        <p class="section-sub"
+           data-en="TV problem short me bata do – hum simple language me solution batayenge. WhatsApp par photo/video bhejna bhi possible hai."
+           data-hi="अपने टीवी की समस्या संक्षेप में बताइए – हम सरल भाषा में समाधान समझाएँगे। आवश्यकता होने पर आप व्हाट्सऐप पर फोटो या वीडियो भी भेज सकते हैं।">
+          TV problem short me bata do – hum simple language me solution batayenge. WhatsApp par photo/video bhejna bhi possible hai.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-box">
+          <div class="contact-label"
+               data-en="Phone &amp; WhatsApp"
+               data-hi="फ़ोन एवं व्हाट्सऐप">
+            Phone &amp; WhatsApp
+          </div>
+          <div class="contact-value">
+            📞 9415194426<br />
+            💬 WhatsApp: 9415194426
+          </div>
+          <div class="contact-small"
+               data-en="TV ka model number, thoda sa problem ka description aur agar ho sake to ek photo/video WhatsApp par bhejein – hum approx estimate ke saath reply karenge."
+               data-hi="टीवी का मॉडल नंबर, समस्या का संक्षिप्त वर्णन तथा संभव हो तो एक फोटो या वीडियो व्हाट्सऐप पर भेजें – हम अनुमानित खर्च के साथ उत्तर देंगे।">
+            TV ka model number, thoda sa problem ka description aur agar ho sake to ek photo/video WhatsApp par bhejein – hum approx estimate ke saath reply karenge.
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:9415194426"
+               class="btn btn-primary"
+               data-en="📞 Call Now"
+               data-hi="📞 अभी कॉल करें">
+              📞 Call Now
+            </a>
+
+            <!-- ✅ SECOND GREEN WHATSAPP BUTTON -->
+            <a href="https://wa.me/9415194426"
+               class="btn btn-whatsapp"
+               data-en='<span class="wa-logo"></span> Chat on WhatsApp'
+               data-hi='<span class="wa-logo"></span> व्हाट्सऐप पर चैट करें'>
+              <span class="wa-logo"></span> Chat on WhatsApp
+            </a>
+          </div>
+
+          <br />
+          <div class="contact-label"
+               data-en="Shop Address"
+               data-hi="दुकान का पता">
+            Shop Address
+          </div>
+          <div class="contact-value">
+            24 A, Near Elite Chouraha, Tilak Market,<br />
+            Civil Lines, Jhansi – 284001, Uttar Pradesh
+          </div>
+          <div class="contact-small"
+               data-en="Elite Chouraha ke paas easy location – auto, bike ya car se asaani se aa sakte ho."
+               data-hi="एलीट चौराहा के पास सुविधाजनक स्थान – ऑटो, बाइक या कार द्वारा आसानी से पहुँचा जा सकता है।">
+            Elite Chouraha ke paas easy location – auto, bike ya car se asaani se aa sakte ho.
+          </div>
+
+          <br />
+          <div class="contact-label"
+               data-en="Timings"
+               data-hi="दुकान का समय">
+            Timings
+          </div>
+          <div class="contact-value">
+            Mon–Sun: 10:00 AM – 8:00 PM<br />
+            Tuesday: Closed
+          </div>
+        </div>
+
+        <div class="map-placeholder" style="padding:0; border:none;">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.302496332858!2d78.57765030903708!3d25.428148477469403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397777ce8b23c407%3A0x9e9b0ea023e31510!2sGuddan%20Tv%20Center!5e0!3m2!1sen!2sin!4v1763835298989!5m2!1sen!2sin"
+    width="100%" 
+    height="260" 
+    style="border:0; border-radius:14px;" 
+    allowfullscreen 
+    loading="lazy">
+  </iframe>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          © <span id="year"></span> Guddan TV Center, Jhansi.
+          <span data-en="All rights reserved." data-hi="सभी अधिकार सुरक्षित।">
+            All rights reserved.
+          </span>
+        </div>
+        <div>
+          LED / LCD / Smart TV Repair &amp; Service – Near Elite Chouraha, Civil Lines.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  // Year
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Language apply function
+  function applyLanguage(lang) {
+    document.documentElement.lang = lang === "hi" ? "hi" : "en";
+
+    document.querySelectorAll("[data-en]").forEach(function (el) {
+      var text = el.getAttribute(lang === "hi" ? "data-hi" : "data-en");
+      if (text) el.innerHTML = text;
+    });
+
+    document.querySelectorAll(".lang-btn").forEach(function (btn) {
+      btn.classList.toggle("active", btn.dataset.lang === lang);
+    });
+  }
+
+  // Buttons
+  document.querySelectorAll(".lang-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyLanguage(btn.dataset.lang);
+    });
+  });
+
+  // Default EN
+  applyLanguage("en");
+</script>
+
+</body>
+</html>
